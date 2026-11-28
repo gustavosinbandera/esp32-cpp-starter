@@ -1,0 +1,15 @@
+build/
+sdkconfig.old
+managed_components/
+
+# Local secrets and generated files
+build-*/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.key
+*private*.pem
+*.keystore
+*.jks
